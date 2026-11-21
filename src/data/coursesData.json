@@ -1,0 +1,37 @@
+[
+	{
+		"id": 1,
+		"title": "Основы JavaScript",
+		"description": "Изучите базовый синтаксис, переменные, циклы и основы работы с функциями.",
+		"isReady": true,
+		"category": "Frontend"
+	},
+	{
+		"id": 2,
+		"title": "Разработка на React",
+		"description": "Погружение в создание компонентов, управление состоянием и работу с хуками.",
+		"isReady": true,
+		"category": "Frontend"
+	},
+	{
+		"id": 3,
+		"title": "Серверный Node.js",
+		"description": "Научитесь создавать серверную логику, работать с API и базами данных.",
+		"isReady": false,
+		"category": "Backend"
+	},
+	{
+		"id": 4,
+		"title": "Проектирование в Figma",
+		"description": "Создание адаптивных интерфейсов, интерактивных прототипов и дизайн-систем.",
+		"isReady": true,
+		"category": "Design"
+	},
+	{
+		"id": 5,
+		"title": "Базы данных и SQL",
+		"description": "Изучите проектирование реляционных баз данных и написание сложных запросов.",
+		"isReady": false,
+		"category": "Backend"
+	}
+]

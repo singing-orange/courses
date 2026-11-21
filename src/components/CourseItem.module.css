@@ -1,0 +1,11 @@
+.card {
+	width: 400px;
+	height: 400px;
+	background: linear-gradient(180deg, #2bd6ae 25.29%, #164570 100%);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	justify-content: space-between;
+	padding: 10px 0 10px 0;
+}
