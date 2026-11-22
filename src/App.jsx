@@ -1,9 +1,9 @@
-import coursesData from './data/coursesData.json'; // Импортируем наш JSON с данными
-import CourseList from './components/CourseList'; // Импортируем компонент списка
+import CourseList from './components/CourseList';
+import courses from "./data/coursesData.json"
 function App() {
 	return (
-		<div>
-			<CourseList courses={coursesData} />
+		<div className='main-page'>
+			<CourseList courses={courses}></CourseList>
 		</div>
 	);
 }
