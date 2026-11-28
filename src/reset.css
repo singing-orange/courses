@@ -110,6 +110,8 @@ input[type='file'] {
 	max-width: 100%;
 }
 
-body {
-	min-height: 100vh;
+body,
+#root {
+	height: 100%;
+	width: 100%;
 }
